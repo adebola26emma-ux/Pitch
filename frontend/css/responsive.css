@@ -1,0 +1,278 @@
+@media(max-width:1050px) {
+    .track-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr))
+    }
+
+    .track-grid .track-card:nth-child(n+5) {
+        display: none
+    }
+
+    .player {
+        grid-template-columns: minmax(160px, 1fr) minmax(260px, 1.3fr) minmax(100px, .6fr);
+        padding: 0 14px;
+        gap: 10px
+    }
+
+    .player-extra .volume-icon,
+    .player-extra input {
+        display: none
+    }
+}
+
+@media(max-width:760px) {
+    .app-shell {
+        display: block;
+        min-height: 100vh
+    }
+
+    .sidebar {
+        display: none
+    }
+
+    .main-area {
+        padding-bottom: 150px
+    }
+
+    .topbar {
+        height: 58px;
+        padding: 0 18px
+    }
+
+    .topbar-actions {
+        gap: 10px
+    }
+
+    .status-label {
+        display: none
+    }
+
+    .view {
+        padding: 20px 18px 35px
+    }
+
+    .hero {
+        min-height: 220px;
+        padding: 23px
+    }
+
+    .hero h1 {
+        font-size: 34px
+    }
+
+    .hero:after {
+        right: -160px
+    }
+
+    .track-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px
+    }
+
+    .track-grid .track-card:nth-child(n+5) {
+        display: block
+    }
+
+    .track-grid .track-card:nth-child(n+5) {
+        display: none
+    }
+
+    .track-row {
+        grid-template-columns: 24px 38px minmax(0, 1fr) 37px 28px;
+        gap: 8px
+    }
+
+    .track-row .row-cover {
+        width: 38px;
+        height: 38px
+    }
+
+    .row-genre {
+        display: none
+    }
+
+    .player {
+        height: 118px;
+        bottom: 54px;
+        grid-template-columns: 1fr auto;
+        grid-template-rows: 59px 37px;
+        gap: 0 10px;
+        padding: 8px 14px 7px;
+        background: #171c19f5
+    }
+
+    .now-playing {
+        grid-column: 1;
+        grid-row: 1
+    }
+
+    .player-art {
+        width: 40px;
+        height: 40px
+    }
+
+    .player-like {
+        display: none
+    }
+
+    .player-center {
+        display: contents
+    }
+
+    .player-controls {
+        grid-column: 2;
+        grid-row: 1;
+        gap: 4px
+    }
+
+    /* .player-controls .icon-button {
+        width: 28px;
+        height: 28px
+    } */
+
+    .player-controls #shuffle-button,
+    .player-controls #repeat-button {
+        display: none;
+        font-size: 17px
+    }
+
+    .player-controls .play-button {
+        width: 34px;
+        height: 34px
+    }
+
+    .seek-row {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        gap: 8px
+    }
+
+    .player-extra {
+        display: none
+    }
+
+    .mobile-nav {
+        display: grid;
+        position: fixed;
+        z-index: 9;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 54px;
+        background: #101312;
+        border-top: 1px solid #2b322d;
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .mobile-nav a {
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 1px;
+        color: #8d978f;
+        font-size: 9px
+    }
+
+    .mobile-nav a span {
+        font-size: 17px
+    }
+
+    .mobile-nav a.active {
+        color: var(--mint)
+    }
+
+    .toast {
+        bottom: 184px
+    }
+
+    .studio-metrics {
+        margin: 17px 0
+    }
+
+    .metric {
+        padding: 14px 9px
+    }
+
+    .metric strong {
+        font-size: 19px
+    }
+
+    .file-fields {
+        grid-template-columns: 1fr
+    }
+
+    .artist-profile-art {
+        width: 82px;
+        height: 82px;
+        font-size: 32px
+    }
+}
+
+@media(max-width:430px) {
+    .history-buttons {
+        display: none
+    }
+
+    .topbar {
+        justify-content: flex-end
+    }
+
+    .account-button {
+        padding: 8px 12px
+    }
+
+    .track-grid {
+        gap: 8px
+    }
+
+    .track-card {
+        padding: 7px
+    }
+
+    .track-meta {
+        padding-top: 8px
+    }
+
+    .track-meta strong {
+        font-size: 10px
+    }
+
+    .track-meta span {
+        font-size: 9px
+    }
+
+    .section-head {
+        margin-top: 26px
+    }
+
+    .page-heading {
+        font-size: 29px
+    }
+
+    .track-row {
+        grid-template-columns: 19px 36px minmax(0, 1fr) 30px 24px;
+        gap: 6px;
+        padding-left: 2px;
+        padding-right: 2px
+    }
+
+    .track-row .row-cover {
+        width: 36px;
+        height: 36px
+    }
+
+    .row-title strong {
+        font-size: 10px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important
+    }
+}

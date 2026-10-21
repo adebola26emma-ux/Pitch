@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+storage/audio/*
+storage/covers/*
+!storage/audio/.gitkeep
+!storage/covers/.gitkeep
